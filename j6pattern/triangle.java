@@ -25,7 +25,7 @@ public class triangle {
         if (r == 0) {
             return;
         }
-        if (c < r) {
+        if (c <= r) {
             System.out.print("*");
             triangle(r, c+1);
         } else {
