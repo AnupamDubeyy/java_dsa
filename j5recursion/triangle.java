@@ -16,7 +16,7 @@ public class triangle {
             System.out.print("*");
         } else {
             triangle2(r-1, 0);
-            System.out.println();
+            System.out.println(" ");
         }
     }
     static void triangle(int r, int c) {
